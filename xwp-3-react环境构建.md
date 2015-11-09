@@ -125,3 +125,9 @@ bunld.js包含了react.js和react-dom.js以及main.js中的所有东西。此文
   "license": "MIT"
 }
 ```
+
+启动服务器,此刻浏览器可以看到输出
+
+    npm run dev
+
+
