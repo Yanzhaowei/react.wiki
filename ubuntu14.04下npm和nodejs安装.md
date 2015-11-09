@@ -16,12 +16,12 @@ sudo vi /etc/profile
 
 文件末尾添加
 
-`
+<code>
 export NODE_HOME=/home/xwp/Downloads/node-v4.2.2-linux-x64
 export PATH=$PATH:$NODE_HOME/bin
 export NODE_PATH=$NODE_HOME/lib/node_modules
+</code>
 
-`
 ## 4.使环境变量生效
 
     source /etc/profile
