@@ -1,8 +1,7 @@
 ## 准备工作
-
-npm install -g babel-cli
-npm install -g browserify
-npm install -g babelify babel-preset-react babel-preset-es2015
+    npm install -g babel-cli
+    npm install -g browserify
+    npm install -g babelify babel-preset-react babel-preset-es2015
 
 ## react文件分离部署法-重点
 创建一个目录
@@ -10,7 +9,33 @@ npm install -g babelify babel-preset-react babel-preset-es2015
     npm init 
 下载react
     http://facebook.github.io/react/downloads/react-0.14.2.zip
-把解压出来的build目录拿出来放到自己的项目中，创建测试文件
+把解压出来的build目录拿出来放到自己的test项目中，创建测试文件`src/main.js和index.html`
+<pre><code>
+//main.js
+ReactDOM.render(
+  <h1>Hello, world xwp!</h1>,
+  document.getElementById('example')
+);
+</code></pre>
+
+<pre><code>
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hello React!</title>
+    <script src="build/react.js"></script>
+    <script src="build/react-dom.js"></script>
+  </head>
+  <body>
+    <div id="example"></div>
+    <script src="lib/main.js">
+    </script>
+  </body>
+</html>
+
+</code></pre>
+
 
 <pre>
 xwp@X61s:~/workspace/react/test$ tree
