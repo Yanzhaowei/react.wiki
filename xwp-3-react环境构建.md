@@ -98,3 +98,30 @@ ReactDOM.render(
     browserify -t babelify --presets react lib/main.js -o lib/bunld.js
 
 bunld.js包含了react.js和react-dom.js以及main.js中的所有东西。此文件较大，不适合多页面部署。
+
+
+## 安装测试服务器browsersync
+
+    http://www.browsersync.io/
+
+    sudo npm install -g browser-sync
+
+    browser-sync start --server --files \"*.*\"
+
+当前目录下所有文件发生修改时，浏览器会自动刷新。
+
+或者修改package.json
+
+```
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "browser-sync start --server --files \"*.*\""
+  }, 
+   "author": "",
+  "license": "MIT"
+}
+```
