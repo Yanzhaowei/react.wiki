@@ -4,7 +4,7 @@ https://nodejs.org/en/
 
 ## 2.解压
 
-tar zxvf node-v4.2.2-linux-x64.tar.gz
+`tar zxvf node-v4.2.2-linux-x64.tar.gz`
 
 解压后所在路径
 
@@ -12,7 +12,7 @@ tar zxvf node-v4.2.2-linux-x64.tar.gz
 
 ## 3.设置到环境变量中
 
-sudo vi /etc/profile
+`sudo vi /etc/profile`
 
 文件末尾添加
 
@@ -24,7 +24,7 @@ export NODE_PATH=$NODE_HOME/lib/node_modules
 
 ## 4.使环境变量生效
 
-    source /etc/profile
+`source /etc/profile`
 
 ## 5.检测版本
 
