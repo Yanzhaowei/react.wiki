@@ -1,10 +1,10 @@
-采用下面的命令可以直接安装([详情参见](ref: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions))
-*nodejs:
+采用下面的命令可以直接安装([详情参见](ref: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions))<br>
+* nodejs:
 ```shell
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
-*可选的build工具
+* 可选的build工具
 ```shell
 sudo apt-get install --yes build-essential
 ```
