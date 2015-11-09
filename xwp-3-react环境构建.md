@@ -11,15 +11,14 @@
     http://facebook.github.io/react/downloads/react-0.14.2.zip
 把解压出来的build目录拿出来放到自己的test项目中，创建测试文件`src/main.js和index.html`
 
-<pre><code>
+```javascript
 //main.js
 ReactDOM.render(
   <h1>Hello, world xwp!</h1>,
   document.getElementById('example')
 );
-</code></pre>
-
-<pre>
+```
+```html
 <!DOCTYPE html>
 <html>
   <head>
@@ -34,8 +33,7 @@ ReactDOM.render(
     </script>
   </body>
 </html>
-</pre>
-
+```
 
 <pre>
 xwp@X61s:~/workspace/react/test$ tree
