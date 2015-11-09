@@ -94,7 +94,7 @@ ReactDOM.render(
   document.getElementById('example')
 );
 ```
-babel --presets es2015,react src/main.js -o lib/main.js
-browserify -t babelify --presets react lib/main.js -o lib/bunld.js
+    babel --presets es2015,react src/main.js -o lib/main.js
+    browserify -t babelify --presets react lib/main.js -o lib/bunld.js
 
-bunld.js包含
+bunld.js包含了react.js和react-dom.js以及main.js中的所有东西。此文件较大，不适合多页面部署。
