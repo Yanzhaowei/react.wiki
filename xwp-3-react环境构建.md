@@ -64,3 +64,37 @@ html文件里需要引用react.js和react-dom.js以及刚刚转换好的lib/main
 当商业部署时，把react.js和react-dom.js换成min版，lib/main.js也预先编译完，放到nginx服务器上。
 
 ## 打包整体部署法
+
+browserify不支持直接打包es2015（es6），所以需要先用babel把es2015的语法转换为es5，再用browserify打包。
+
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hello React!</title>
+  </head>
+  <body>
+    <div id="example"></div>
+  </body>
+  <script src="lib/bunld.js"></script>
+</html>
+```
+"--save"安装到本项目内，-g安装到全局环境中。--save使用时需要先npm init创建npm管理文件。
+    npm install --save react react-dom
+
+```javascript
+// main.js
+var React = require('react');
+var ReactDOM = require('react-dom');
+
+ReactDOM.render(
+  <h1>Hello, world!</h1>,
+  document.getElementById('example')
+);
+```
+babel --presets es2015,react src/main.js -o lib/main.js
+browserify -t babelify --presets react lib/main.js -o lib/bunld.js
+
+bunld.js包含
