@@ -1,14 +1,35 @@
-1.安装nodejs
+## 1.安装nodejs，到官网下载，v4.2.2版本
 
-sudo add-apt-repository ppa:chris-lea/node.js
-sudo apt-get update
-sudo apt-get install nodejs 
+https://nodejs.org/en/
 
-2.检测版本
+## 2.解压
 
-node  --version
-npm -v
+tar zxvf node-v4.2.2-linux-x64.tar.gz
 
-3.升级npm
+解压后所在路径
 
-sudo npm install -g npm
+/home/xwp/Downloads/node-v4.2.2-linux-x64
+
+## 3.设置到环境变量中
+
+sudo vi /etc/profile
+
+文件末尾添加
+
+`
+export NODE_HOME=/home/xwp/Downloads/node-v4.2.2-linux-x64
+export PATH=$PATH:$NODE_HOME/bin
+export NODE_PATH=$NODE_HOME/lib/node_modules
+
+`
+## 4.使环境变量生效
+
+    source /etc/profile
+
+## 5.检测版本
+
+    xwp@X61s:~/Downloads/node-v4.2.2-linux-x64$ node -v
+    v4.2.2
+    xwp@X61s:~/Downloads/node-v4.2.2-linux-x64$ npm -v
+    3.3.12
+
