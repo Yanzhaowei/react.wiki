@@ -6,4 +6,4 @@
 
 # 书写wiki请使用markdown语法，下列为一个简明教程，先看此教程。
 
-http://www.jianshu.com/p/7bd23251da0a/
+http://www.tuicool.com/articles/zIJrEjn
