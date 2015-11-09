@@ -1,0 +1,43 @@
+## 准备工作
+
+npm install -g babel-cli
+npm install -g browserify
+npm install -g babelify babel-preset-react babel-preset-es2015
+
+## react文件分离部署法-重点
+创建一个目录
+    mkdir test
+    npm init 
+下载react
+    http://facebook.github.io/react/downloads/react-0.14.2.zip
+把解压出来的build目录拿出来放到自己的项目中，创建测试文件
+
+<pre>
+xwp@X61s:~/workspace/react/test$ tree
+.
+├── build
+│   ├── react-dom.js
+│   ├── react-dom.min.js
+│   ├── react.js
+│   ├── react.min.js
+│   ├── react-with-addons.js
+│   └── react-with-addons.min.js
+├── index.html
+├── lib
+│   └── main.js
+└── src
+    └── main.js
+
+</pre>
+
+把jsx风格src/main.js，转换为部署时使用的js
+    babel --presets es2015,react src/main.js -o lib/main.js
+调试时，文件保存，自动转换
+    babel --presets es2015,react --watch src/main.js -o lib/main.js
+
+
+html文件里需要引用react.js和react-dom.js以及刚刚转换好的lib/main.js
+
+当商业部署时，把react.js和react-dom.js换成min版，lib/main.js也预先编译完，放到nginx服务器上。
+
+## 打包整体部署法
