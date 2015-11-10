@@ -57,6 +57,8 @@ xwp@X61s:~/workspace/react/test$ tree
     babel --presets es2015,react src/main.js -o lib/main.js
 调试时，文件保存，自动转换
     babel --presets es2015,react --watch src/main.js -o lib/main.js
+目录保存,自动转换
+    babel --presets es2015,react --watch src/ -d lib/
 
 
 html文件里需要引用react.js和react-dom.js以及刚刚转换好的lib/main.js
