@@ -6,6 +6,7 @@ material-ui： https://github.com/callemall/material-ui/tree/master/examples/bro
 django表单： https://github.com/viewflow/django-material
 django例子： http://forms.viewflow.io/
 谷歌官网： https://www.google.com/design/spec/material-design/introduction.html
+一个直接在html引用，material风格，非常小： http://materializecss.com/getting-started.html
 </pre>
 
 ## bootstrap
