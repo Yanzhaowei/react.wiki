@@ -1,2 +1,2 @@
 1. python中的列表处理
-    * [filter, map, reduce, lambda 的用法]（http://www.07net01.com/program/74691.html）
+    * [filter, map, reduce, lambda 的用法](http://www.07net01.com/program/74691.html)
