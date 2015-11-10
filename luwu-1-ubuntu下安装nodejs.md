@@ -4,7 +4,7 @@
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
-* 可选的build工具
+* 可选的build工具 (编译和安装native addon前需要）
 ```shell
 sudo apt-get install --yes build-essential
 ```
