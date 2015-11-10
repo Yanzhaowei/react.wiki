@@ -2,13 +2,22 @@
 
 <pre>
 material-ui： https://github.com/callemall/material-ui/tree/master/examples/browserify-gulp-example
-样式表： http://material-ui.com/#/components/appbar
-django表单：https://github.com/viewflow/django-material
-django例子：http://forms.viewflow.io/
-谷歌官网：https://www.google.com/design/spec/material-design/introduction.html
+样式表：  http://material-ui.com/#/components/appbar
+django表单： https://github.com/viewflow/django-material
+django例子： http://forms.viewflow.io/
+谷歌官网： https://www.google.com/design/spec/material-design/introduction.html
 </pre>
+
+## bootstrap
+react支持的bootstrap： http://react-bootstrap.github.io/components.html
+
 
 ## react
 <pre>
-python支持react：https://github.com/reactjs/react-python/blob/master/README.md
+python支持react： https://github.com/reactjs/react-python/blob/master/README.md
+中文react： http://reactjs.cn/react/docs/getting-started.html
 </pre>
+
+## 实例网站
+
+三联书社：  http://daren.slaclinic.com/
