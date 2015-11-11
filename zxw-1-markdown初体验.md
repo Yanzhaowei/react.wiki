@@ -29,10 +29,11 @@
 +aaaa
 +bbbb
 +cccc
----c
+
+```c
 int main(void)
 {
   int a=10;
   print("%s\n", a);
 }
----
+```
