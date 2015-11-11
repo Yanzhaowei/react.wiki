@@ -1,1 +1,1 @@
-https://github.com/airbnb/javascript/tree/master/react
+js语法标准：https://github.com/airbnb/javascript/tree/master/react
