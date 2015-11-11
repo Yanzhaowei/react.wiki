@@ -1,10 +1,12 @@
 ## 1. [编程规范](https://github.com/airbnb/javascript/blob/master/react/README.md)
 ## 2. reaction 运行流程
 * 准备
-    * 1. npm3.3.12
-    * 2. babel相关
-    * 3. browsersync
+    * npm3.3.12
+    * babel相关 
+        1. [Babel-现在开始使用 ES6](http://www.cnblogs.com/whitewolf/p/4357916.html)
+    * browsersync
 ```shell
+     # 安装npm
      npm install -g babel-cli
      npm install -g browserify
      npm install -g babelify babel-preset-react babel-preset-es2015
