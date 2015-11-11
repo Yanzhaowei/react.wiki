@@ -18,3 +18,10 @@
 ### 官方
 
     http://www.ecma-international.org/ecma-262/6.0/index.html
+
+
+## html与css规范
+
+class和id用小写字母，并且class用“-”分割命名，id用用“_”分割命名因为很多浏览器会把id直接添加到全局scope，容易和js里起的变量名冲突，但如果id里面带有下划线，就只能像window['xxx_xx']这样访问，而不能直接当作变量名访问，就不会和js里的变量名冲突了。
+    
+    <div id="s_lm_wrap" class="s-isindex-wrap">
