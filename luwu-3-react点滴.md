@@ -5,6 +5,7 @@
     * babel相关 
         1. [Babel-现在开始使用 ES6](http://www.cnblogs.com/whitewolf/p/4357916.html)
     * browsersync
+    * [下载react](http://facebook.github.io/react/downloads.html)，将六个js文件放到build文件夹中
 ```shell
      # 安装npm
      npm install -g babel-cli
