@@ -108,7 +108,12 @@ bunld.js包含了react.js和react-dom.js以及main.js中的所有东西。此文
 
     sudo npm install -g browser-sync
 
-    browser-sync start --server --files \"*.*\"
+    browser-sync start --server --files "*.*"
+
+    // --files 路径是相对于运行该命令的项目（目录） 
+    browser-sync start --server --files "css/*.css, *.html"
+    // 如果你的文件层级比较深，您可以考虑使用 **（表示任意目录）匹配，任意目录下任意.css 或 .html文件。 
+    browser-sync start --server --files "**/*.css, **/*.html"
 
 当前目录下所有文件发生修改时，浏览器会自动刷新。
 
