@@ -17,6 +17,8 @@
 
 和所有 DOM 事件一样，所有的 HTML 原生组件都支持 onChange 属性，而且可以用来监听冒泡的 change 事件。
 
+-----
+
 
 react语法 
 
