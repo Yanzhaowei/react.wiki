@@ -4,7 +4,7 @@
 ## 2. reaction 运行流程
 * 准备
     * npm3.3.12
-    * babel相关 
+    * babel相关 v6.1.4
         1. [Babel-现在开始使用 ES6](http://www.cnblogs.com/whitewolf/p/4357916.html)
     * browsersync
     * [下载react](http://facebook.github.io/react/downloads.html)，将六个js文件放到build文件夹中
