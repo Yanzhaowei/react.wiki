@@ -1,6 +1,4 @@
-目录：
-1. [[编程规范]](# num1)
-## 1. [[编程规范]](https://github.com/airbnb/javascript/blob/master/react/README.md) ]<a name="num1"></a>
+## 1. [编程规范](https://github.com/airbnb/javascript/blob/master/react/README.md) 
 ## 2. reaction 运行流程
 * 准备
     * npm3.3.12
