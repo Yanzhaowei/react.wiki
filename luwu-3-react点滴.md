@@ -23,3 +23,32 @@
      browser-sync start --server --files "*.*"
 ```
 * 测试（[官方网站](https://facebook.github.io/react/))
+    # html:格式相对固定
+'''html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <!-- 用于屏幕适配 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <!-- 用于禁用缓存，在发布版中需要注释掉 -->
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="cache-control" content="no-cache">
+
+	<title>hello react</title>
+    <!-- 引入react相关的js模块 -->
+	<script src="build/react.min.js"></script>
+	<script src="build/react-dom.min.js"></script>
+	<script src="build/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.23/browser.min.js"></script>
+	<link rel="stylesheet" type="text/css" href="app.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+	<div id="example"></div>
+	<script src="lib/main.js"></script>
+</body>
+</html>
+'''
+    # jsx
