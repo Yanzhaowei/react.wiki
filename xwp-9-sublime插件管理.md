@@ -122,4 +122,20 @@ Sublime版的在当前文件夹内打开
 + 关闭当前标签文件`ctrl+f4`
 + f11全屏
 
+## 5.脚本一键安装
 
+```bash
+cd ~/home/xwp/.config/sublime-text-3/Packages
+
+echo Install...
+echo ==================================================
+
+echo === Package Control ===
+rm -rf "Package Control"
+git clone https://github.com/JustQyx/Sublime-Text-Package-Control.git "Package Control"
+
+echo === Block Cursor Everwhere ===
+rm -rf "Block Cursor Everwhere"
+git clone https://github.com/ingshtrom/BlockCursorEverywhere.git "Block Cursor Everwhere"
+...
+```
