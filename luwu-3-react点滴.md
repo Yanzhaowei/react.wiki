@@ -22,7 +22,8 @@
 ```
 * 测试（[官方网站](https://facebook.github.io/react/))
     # html:格式相对固定
-'''html
+
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -48,5 +49,5 @@
 	<script src="lib/main.js"></script>
 </body>
 </html>
-'''
+```
     # jsx
