@@ -261,3 +261,4 @@ Exec=bash -c 'LD_PRELOAD=/usr/lib/libsublime-imfix.so /opt/sublime_text/sublime_
 Exec=bash -c 'LD_PRELOAD=/usr/lib/libsublime-imfix.so /opt/sublime_text/sublime_text' -n
 ```
 这样就通过快捷方式打开SublimeText 3就可以支持中文输入了。
+参考链接:http://blog.csdn.net/cywosp/article/details/32350899
