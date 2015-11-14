@@ -245,12 +245,19 @@ void gtk_im_context_set_client_window (GtkIMContext *context,
     sudo cp libsublime-imfix.so /usr/lib/
 
 修改/usr/share/applications/sublime_text.desktop文件
-    sudo vim /usr/share/applications/sublime_text.desktop
+    
+```
+sudo vim /usr/share/applications/sublime_text.desktop
+```
 
 打开后将Exec=/opt/sublime_text/sublime_text %F修改为
-    Exec=bash -c 'LD_PRELOAD=/usr/lib/libsublime-imfix.so /opt/sublime_text/sublime_text' %F
+
+```
+Exec=bash -c 'LD_PRELOAD=/usr/lib/libsublime-imfix.so /opt/sublime_text/sublime_text' %F
+```
 
 将Exec=/opt/sublime_text/sublime_text -n修改为
-    Exec=bash -c 'LD_PRELOAD=/usr/lib/libsublime-imfix.so /opt/sublime_text/sublime_text' -n
-
+```
+Exec=bash -c 'LD_PRELOAD=/usr/lib/libsublime-imfix.so /opt/sublime_text/sublime_text' -n
+```
 这样就通过快捷方式打开SublimeText 3就可以支持中文输入了。
