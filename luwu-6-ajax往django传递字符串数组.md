@@ -1,7 +1,7 @@
 1. 数据格式
-'''python
+```python
 x = {para:['a', 'b', 'c']}
-'''
+```
 2. data中的设置
 data: $.param(x)
 3. django中接收的数据
