@@ -9,5 +9,18 @@
 
 ## django设置
 
+in my Django settings.py file I have
+```
+MIDDLEWARE_CLASSES = (
+  ....
+  'django.middleware.clickjacking.XFrameOptionsMiddleware',
+)
 
+and
 
+X_FRAME_OPTIONS = 'ALLOW-FROM http://123.123.123.123/'
+```
+
+参考：
+
+http://stackoverflow.com/questions/22044725/how-to-allow-x-frame-options-for-facebook-in-django-app
