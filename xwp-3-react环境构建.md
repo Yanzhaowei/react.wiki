@@ -9,10 +9,10 @@
     npm init 
 下载react
     http://facebook.github.io/react/downloads/react-0.14.2.zip
-把解压出来的build目录拿出来放到自己的test项目中，创建测试文件`src/main.js和index.html`
+把解压出来的build目录拿出来放到自己的test项目中，创建测试文件`src/main.jsx和index.html`
 
 ```javascript
-//main.js
+//main.jsx
 ReactDOM.render(
   <h1>Hello, world xwp!</h1>,
   document.getElementById('example')
@@ -49,14 +49,14 @@ xwp@X61s:~/workspace/react/test$ tree
 ├── lib
 │   └── main.js
 └── src
-    └── main.js
+    └── main.jsx
 
 </pre>
 
-把jsx风格src/main.js，转换为部署时使用的js
-    babel --presets es2015,react src/main.js -o lib/main.js
+把jsx风格src/main.jsx，转换为部署时使用的js
+    babel --presets es2015,react src/main.jsx -o lib/main.js
 调试时，文件保存，自动转换
-    babel --presets es2015,react --watch src/main.js -o lib/main.js
+    babel --presets es2015,react --watch src/main.jsx -o lib/main.js
 目录保存,自动转换
     babel --presets es2015,react --watch src/ -d lib/
 
@@ -87,7 +87,7 @@ browserify不支持直接打包es2015（es6），所以需要先用babel把es201
     npm install --save react react-dom
 
 ```javascript
-// main.js
+// main.jsx
 var React = require('react');
 var ReactDOM = require('react-dom');
 
@@ -96,7 +96,7 @@ ReactDOM.render(
   document.getElementById('example')
 );
 ```
-    babel --presets es2015,react src/main.js -o lib/main.js
+    babel --presets es2015,react src/main.jsx -o lib/main.js
     browserify -t babelify --presets react lib/main.js -o lib/bunld.js
 
 bunld.js包含了react.js和react-dom.js以及main.js中的所有东西。此文件较大，不适合多页面部署。
