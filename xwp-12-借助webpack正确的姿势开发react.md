@@ -24,16 +24,17 @@ webpacktest目录是安装配置好的目录，react和babel等都已经安装�
 
 3. 开发时，修改component.js里的“helloworld”,当保存时，可以看到浏览器自动加载刷新
 
+.
+├── app
+│   ├── a.jpg
+│   ├── component.js
+│   ├── main.js
+│   └── myapp.css
+├── build
+│   ├── bundle.js
+│   ├── index.html
+│   └── myapp.css
 
-`├── app`
-`│   ├── a.jpg`
-`│   ├── component.js`
-`│   ├── main.js`
-`│   └── myapp.css`
-`├── build`
-`│   ├── bundle.js`
-`│   ├── index.html`
-`│   └── myapp.css`
 
 
 
