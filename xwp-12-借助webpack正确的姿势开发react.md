@@ -47,3 +47,13 @@ webpacktest目录是安装配置好的目录，react和babel等都已经安装�
     npm run deploy
 
 此时生成的bundle.js文件大约300k。
+
+### 测试发布文件
+
+进入到/home/itcast/workspace/nuanxin1111/react/webpacktest/build
+
+借助python自带的httpserver
+
+　　　　python -m SimpleHTTPServer 8080
+
+查看浏览器，此时使用的bunld.js就是发布时使用的。
