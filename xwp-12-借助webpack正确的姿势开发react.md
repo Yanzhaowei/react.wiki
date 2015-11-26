@@ -14,7 +14,7 @@ webpacktest目录是安装配置好的目录，react和babel等都已经安装�
 
 ### 开发调试
 
-1.在/home/itcast/workspace/nuanxin1111/react/webpacktest目录下
+1. 在/home/itcast/workspace/nuanxin1111/react/webpacktest目录下
     
     npm run dev
 
