@@ -1,5 +1,5 @@
 关于webpack设置端口的探讨见[github issue 80](https://github.com/webpack/webpack-dev-server/issues/80)和[源码设置](https://github.com/webpack/webpack-dev-server/commit/b276463e0d949bbadec8e08b39ea18b66aebc77f) <br />
-如果需要更详细的信息可以查看webpack-dev-server.js文件<br />
+如果需要其他参数的信息可以查看webpack-dev-server.js文件<br />
 
 
 ***
