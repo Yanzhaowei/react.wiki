@@ -7,12 +7,12 @@
     第二步创建git用户管理git服务器： $ sudo adduser git
 
     第三步收集用户证书，所有需要跟这个服务器交互的用户需要提交自己的ssh公钥到远程服务器的指定目录
-公钥的生成口令为$ ssh-keygen -t rsa -C "youremail@example.com"。把所有公钥导入到
-/home/git/.ssh/authorized_keys文件里，一行一个。eg: cat baiyang.pub >> authorized_keys
+    公钥的生成口令为$ ssh-keygen -t rsa -C "youremail@example.com"。把所有公钥导入到
+    /home/git/.ssh/authorized_keys文件里，一行一个。eg: cat baiyang.pub >> authorized_keys
 
     第四步创建一个空的库：$ sudo git init --bare sample.git，--bare说明这个初始化的是一个空库，
-只做版本记录，没有工作区,所以一些操作无法在生成的sample.git里操作。sample这个名字也是随便命名的，看
-个人兴趣爱好
+    只做版本记录，没有工作区,所以一些操作无法在生成的sample.git里操作。sample这个名字也是随便命名的，看
+    个人兴趣爱好
     
     第五步，更改所有权：$ sudo chown -R git:git sample.git
 
