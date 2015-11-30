@@ -3,7 +3,7 @@
 
 
 ***
-1. package.json文件
+# 1. package.json文件
 ```js
 "scripts": {
     "build": "webpack",
@@ -13,7 +13,7 @@
   }
 ```
 
-2. webpack-config.js文件
+# 2. webpack-config.js文件
 ```js
 bundle: [
     'webpack/hot/dev-server',
