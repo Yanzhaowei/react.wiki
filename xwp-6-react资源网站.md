@@ -26,5 +26,6 @@ python支持react： https://github.com/reactjs/react-python/blob/master/README.
 
 ## 讲react的好贴
 
-    http://www.tuicool.com/articles/AzQzEbq
-    http://www.reqianduan.com/2297.html
+    父子组件通信：http://www.tuicool.com/articles/AzQzEbq
+    todo例子：http://www.reqianduan.com/2297.html
+    mixin透彻分析：http://segmentfault.com/a/1190000002704788
