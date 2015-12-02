@@ -9,3 +9,11 @@ React.createElement(
       ),
 
 ```
+
+但是不建议这么做，还是通过修改初始化时候的一些props达到效果为佳
+
+```
+<Tabs tabItemContainerStyle={{bottom:0, position:'absolute', zIndex:10}}
+        inkBarStyle={{width:0}}
+>
+```
