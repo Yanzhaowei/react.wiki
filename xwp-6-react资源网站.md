@@ -23,3 +23,8 @@ python支持react： https://github.com/reactjs/react-python/blob/master/README.
 ## 实例网站
 
 三联书社：  http://daren.slaclinic.com/
+
+## 讲react的好贴
+
+    http://www.tuicool.com/articles/AzQzEbq
+    http://www.reqianduan.com/2297.html
