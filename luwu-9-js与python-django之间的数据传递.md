@@ -1,6 +1,4 @@
-### 一般情况 [Django传递数据给JS](http://www.ziqiangxuetang.com/django/django-json-templates.html)
-这里指的是将django模板变量转化成js能使用的变量
-#### 一般情况
+#### 一般情况 参见[Django传递数据给JS](http://www.ziqiangxuetang.com/django/django-json-templates.html)
 ```python
 # 单个变量， 列表， 字典
 def test(request):
