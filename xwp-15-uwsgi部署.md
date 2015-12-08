@@ -30,7 +30,19 @@ daemonize = uwsgi.log     #注释掉此行可转为前台输出，否则输出�
 ```
 ## 操作流程
 1. 把项目目录下的静态资源文件收集到STATIC_ROOT指定的目录里(/var/static/)。
-python manage.py collectstatic
-/usr/local/nginx/sbin/nginx -s reload
-uwsgi --ini uWSGI.ini
-killall -9 uwsgi
+
+    python manage.py collectstatic
+
+2. nginx重新加载配置文件。
+
+    /usr/local/nginx/sbin/nginx -s reload
+
+3. 启动uwsgi服务，在项目根目录下操作
+
+    uwsgi --ini uWSGI.ini
+
+4. 停止uwsgi服务
+
+    killall -9 uwsgi
+
+备注：现在项目部署成uwsgi才可以上传图片和显示图片
