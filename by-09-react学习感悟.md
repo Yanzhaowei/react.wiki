@@ -262,7 +262,7 @@
         }
         
         render(){
-            <div oncClick={()=>{this.goToB()}}>
+            <div onClick={()=>{this.goToB()}}>
                 我是A组件，点我进入B组件
             </div>
         }
@@ -278,7 +278,7 @@
         }
         
         render(){
-            <div oncClick={()=>{this.returnToA()}}>
+            <div onClick={()=>{this.returnToA()}}>
                 我是B组件，点我返回组件
             </div>
         }
