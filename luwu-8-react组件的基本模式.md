@@ -24,6 +24,13 @@ class MyList extends React.Component {
         );
     }
 }
+MyList.propTypes = {
+    name: React.PropTypes.string,
+}
+
+MyList.defaultProps = {
+    name: 'lisi',
+}
 
 export default MyList;
 ```
