@@ -236,7 +236,7 @@
         
         setPage(pageName,args){
             //args为页面参数，js对象做参数，可以传输大量信息
-            this.setPage({pageName:pageName,pageArgs:args});
+            this.setState({pageName:pageName,pageArgs:args});
         }
         
         render(){
