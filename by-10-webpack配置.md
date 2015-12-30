@@ -5,7 +5,7 @@ http://www.jianshu.com/p/8adf4c2bfa51
 
 http://segmentfault.com/a/1190000002551952
 
-http://webpack.github.io/docs/webpack-dev-server.html
+http://webpack.github.io/docs/webpack-dev-server.html  这个是官方的，有给出非静态文件的解决方案
 
 
     改动的地方
