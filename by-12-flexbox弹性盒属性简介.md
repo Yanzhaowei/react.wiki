@@ -63,5 +63,6 @@
     flex-basis:伸缩的基准值，剩余控件按比例进行伸缩
 
 
-
+#参考
+http://www.w3cplus.com/css3/a-guide-to-flexbox.html
     
