@@ -64,5 +64,6 @@
 
 
 #参考
-http://www.w3cplus.com/css3/a-guide-to-flexbox.html
+大体认识：http://www.w3cplus.com/css3/a-guide-to-flexbox.html
+具体缩放控制：http://segmentfault.com/a/1190000002490633
     
