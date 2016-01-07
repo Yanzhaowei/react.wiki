@@ -37,6 +37,10 @@ ubuntu14.04安装react-native开发环境
 		export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/build-tools
 		export USE_GLOBAL_ADK=/home/xwp/adt-bundle-linux/sdk
 
+## 重启电脑
+
+上述环境安装好后，需要重启电脑，使环境变量生效。
+
 ## 安装watchman监视器
 
 	unzip watchman-master.zip
