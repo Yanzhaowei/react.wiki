@@ -17,7 +17,7 @@
     
     伪代码
 
-`javascript
+```javascript
     constructor(){
         super();
         this.state = {num:0}
@@ -33,7 +33,7 @@
             </div>
         )
     }
-`
+```
  
     效果:点击按钮，页面显示num的位置局部刷新
 
