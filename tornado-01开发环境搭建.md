@@ -101,3 +101,8 @@ daemonize yes
 redis-server /etc/redis.conf
 ```
 默认端口 6379
+
+## 1.5 安装mysql
+```
+sudo apt-get install mysql-server
+```
