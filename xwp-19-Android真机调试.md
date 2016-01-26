@@ -32,9 +32,13 @@
     
      react-native run-android
 
-### 备注：如果你手机有360，安装好app后，白屏，需要去360里开启这个应用的一些权限；华为x2手机安装失败，目前解决方案是
+### 备注
 
-     /home/xingwenpeng/workspace/reactnative/react-native-android-tablayout/example/android/app/build/outputs/apk目录下拷贝app-debug.apk到手机上，然后再安装，同步下载js。
+如果你手机有360，安装好app后，白屏，需要去360里开启这个应用的一些权限；华为x2手机安装失败，目前解决方案是
+
+     /home/xingwenpeng/workspace/reactnative/react-native-android-tablayout/example/android/app/build/outputs/apk
+
+    目录下拷贝app-debug.apk到手机上，然后再安装，同步下载js。
 
     adb install android/app/build/outputs/apk/app-debug.apk
 
