@@ -4,7 +4,7 @@
 
 
      xingwenpeng@xingwenpeng-T420:~/workspace/reactnative/react-native-android-tablayout/example$ lsusb
-     Bus 002 Device 014: ID **12d1:1077** Huawei Technologies Co., Ltd. 
+     Bus 002 Device 014: ID 12d1:1077 Huawei Technologies Co., Ltd. 
      Bus 002 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
      Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
      Bus 001 Device 005: ID 04f2:b221 Chicony Electronics Co., Ltd integrated camera
