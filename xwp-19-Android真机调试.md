@@ -1,7 +1,6 @@
 
 
-1.识别手机,lsusb查看设备编号
-
+1.识别手机,lsusb查看设备编号,"ID 12d1:1077 Huawei"
 
      xingwenpeng@xingwenpeng-T420:~/workspace/reactnative/react-native-android-tablayout/example$ lsusb
      Bus 002 Device 014: ID 12d1:1077 Huawei Technologies Co., Ltd. 
