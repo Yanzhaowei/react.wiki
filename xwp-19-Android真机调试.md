@@ -1,17 +1,17 @@
-##
+
 
 1.识别手机,lsusb查看设备编号
 
 
-> > > xingwenpeng@xingwenpeng-T420:~/workspace/reactnative/react-native-android-tablayout/example$ lsusb
-> > > Bus 002 Device 014: ID **12d1:1077** Huawei Technologies Co., Ltd. 
-> > > Bus 002 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
-> > > Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-> > > Bus 001 Device 005: ID 04f2:b221 Chicony Electronics Co., Ltd integrated camera
-> > > Bus 001 Device 004: ID 0a5c:217f Broadcom Corp. BCM2045B (BDC-2.1)
-> > > Bus 001 Device 003: ID 147e:2016 Upek Biometric Touchchip/Touchstrip Fingerprint Sensor
-> > > Bus 001 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
-> > > Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+     xingwenpeng@xingwenpeng-T420:~/workspace/reactnative/react-native-android-tablayout/example$ lsusb
+     Bus 002 Device 014: ID **12d1:1077** Huawei Technologies Co., Ltd. 
+     Bus 002 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
+     Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+     Bus 001 Device 005: ID 04f2:b221 Chicony Electronics Co., Ltd integrated camera
+     Bus 001 Device 004: ID 0a5c:217f Broadcom Corp. BCM2045B (BDC-2.1)
+     Bus 001 Device 003: ID 147e:2016 Upek Biometric Touchchip/Touchstrip Fingerprint Sensor
+     Bus 001 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
+     Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 
 2.设置adb识别设备属性
 
