@@ -104,8 +104,7 @@ settings = {
 片段将产生一个你自己的值：
 ```
 >>> import base64, uuid
->>> base64.b64encode(uuid.uuid4().bytes +
-uuid.uuid4().bytes)
+>>> base64.b64encode(uuid.uuid4().bytes + uuid.uuid4().bytes)
 'bZJc2sWbQLKos6GkHn/VB9oXwQt8S0R0kRvJ5/xJ89E='
 ```
 在 handler 里面把 set_cookie 和 get_cookie 改成 set_secure_cookie 和 get_secure_cookie 就行了，其他方面不需要变动。我们可以在之前的 js 中打印 cookie,观察两者的变化.
