@@ -39,6 +39,7 @@ settings = {
        }
 ```
 在这个定义配置的文件中，我们设置了cookie和session的配置，配置了redis,mongodb,mysql的服务。我们可以根据需要在这里增加或者修改配置。
+
 config/urls.py
 ```
 import os
@@ -54,6 +55,7 @@ urls = [
 ```
 在进行一个模块开发的时候，你需要做的首先就是在这注册你的handler,这个很像我们在做django时候的urls,事实上工作起来也类似。我们要做一个注册模块，首先我们在urls中注册了我们自己的handler。
 接着我们要写自己的handler
+
 handler/index.py
 ```
 import tornado.web
