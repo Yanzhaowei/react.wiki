@@ -1,5 +1,6 @@
 我们现在来写一个注册模块来看看各个目录模块之间是如何协同工作的。
-首先config/settings
+首先
+config/settings
 ```
 settings = { 
         #"secure cookies":True,
