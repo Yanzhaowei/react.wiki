@@ -70,6 +70,12 @@ django一些语法快速补齐功能，参考如下
 ### ColorPicker
 屏幕拾色器
     ctrl+shift+c
+### emmet
+代码简写扩展神器
+
+   ul#test>li*4
+   Ctrl+e展开上述指令
+    
 
 ### OmniMarkupPreviewer
 更多插件，设置OmniMarkupPreviewer的package setting中的default。修改里面的extensions
