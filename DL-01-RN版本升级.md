@@ -9,4 +9,3 @@
 > * 4,重启电脑以重启packager
 > * 5,执行react-native upgrade
 > * 6，重新run-android
-------
