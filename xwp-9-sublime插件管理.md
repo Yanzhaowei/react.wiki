@@ -35,7 +35,13 @@ import urllib.request,os; pf = 'Package Control.sublime-package'; ipp = sublime.
 django一些语法快速补齐功能，参考如下
     https://packagecontrol.io/packages/Djaneiro
 ### Emmet
-快速缩写html,tab补齐
+快速缩写html,tab补齐,
+
+代码简写扩展神器
+
+   ul#test>li*4
+   Ctrl+e展开上述指令
+
 
     html:5    补齐html
     p.foo     补齐class
@@ -70,11 +76,7 @@ django一些语法快速补齐功能，参考如下
 ### ColorPicker
 屏幕拾色器
     ctrl+shift+c
-### emmet
-代码简写扩展神器
 
-   ul#test>li*4
-   Ctrl+e展开上述指令
     
 
 ### OmniMarkupPreviewer
