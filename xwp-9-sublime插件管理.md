@@ -247,7 +247,7 @@ void gtk_im_context_set_client_window (GtkIMContext *context,
 }
 ```
 3. 编译
-    gcc -shared -o libsublime-imfix.so sublime_imfix.c  `pkg-config --libs --cflags gtk+-2.0` -fPIC
+    gcc -shared -o libsublime-imfix.so sublime_imfix.c  \`pkg-config --libs --cflags gtk+-2.0\` -fPIC
 
 4. 设置共享库加载
     sudo cp libsublime-imfix.so /usr/lib/
