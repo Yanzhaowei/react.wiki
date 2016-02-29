@@ -110,8 +110,7 @@ genymotion镜像（android）需要虚拟机
 
 ## 不在Ubuntu中安装模拟器时执行此步(非必须)
 	在Windows中安装天天模拟器
-        将run-android生成的apk复制出来安装到天天模拟器中
+	将run-android生成的apk复制出来安装到天天模拟器中
 	安装完成后设置IP和端口即可
-
 
 
