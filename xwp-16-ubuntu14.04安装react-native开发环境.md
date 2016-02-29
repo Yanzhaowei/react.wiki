@@ -109,8 +109,9 @@ genymotion镜像（android）需要虚拟机
 	react-native run-android
 
 ## 不在Ubuntu中安装模拟器时执行此步(非必须)
+	执行完run-android会报错,不用管
 	在Windows中安装天天模拟器
 	将run-android生成的apk复制出来安装到天天模拟器中
 	安装完成后设置IP和端口即可
-
+	apk所在目录: 项目目录/android/app/build/outputs/apk/app-debug.apk
 
