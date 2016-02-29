@@ -60,7 +60,7 @@ ubuntu14.04安装react-native开发环境
 	npm config set disturl https://npm.taobao.org/dist
 	npm install -g react-native-cli
 
-## 安装virtualbox虚拟机
+## 安装virtualbox虚拟机(如果Ubuntu在虚拟机中,为了简易,可不安装此处的虚拟机和的镜像)
 
 genymotion镜像（android）需要虚拟机
 
@@ -72,7 +72,7 @@ genymotion镜像（android）需要虚拟机
 	重新执行安装命令
 	sudo dpkg -i virtualbox-5.0_5.0.12-104815-Ubuntu-trusty_amd64.deb
 
-## 安装镜像
+## 安装镜像(如果Ubuntu在虚拟机中,为了简易,可不安装此处的虚拟机和的镜像)
 赋予执行权限
 
 	chmod 777 genymotion-2.6.0-linux_x64.bin
@@ -108,6 +108,10 @@ genymotion镜像（android）需要虚拟机
 	第一次运行时，需要下载很多包，比较耗时
 	react-native run-android
 
+## 不在Ubuntu中安装模拟器时执行此步(非必须)
+	在Windows中安装天天模拟器
+        将run-android生成的apk复制出来安装到天天模拟器中
+	安装完成后设置IP和端口即可
 
 
 
