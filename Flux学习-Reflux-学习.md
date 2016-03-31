@@ -20,7 +20,7 @@
 
 
 
-  ## Flux 和Reflux 的区别和联系
+# Flux 和Reflux 的区别和联系
      ## 相同点：
          1.都是单向数据流
          2.有actions 和stores 
@@ -29,6 +29,6 @@
          2. Reflux通过监听actions行为，无需进行冗余的switch判断
          3. Reflux中stores可以相互监听，可以进行进一步的数据聚合操作，如map/reduce
          
-  ## 详细参考资料：    1. https://segmentfault.com/a/1190000002793786?utm_source=tuicool
+# 详细参考资料：    1. https://segmentfault.com/a/1190000002793786?utm_source=tuicool
                       2. http://www.jcodecraeer.com/a/javascript/2015/0311/2581.html
                       3. http://www.reactjs.cn/react/docs/thinking-in-react.html
